@@ -137,8 +137,6 @@ Open‑source **tunable‑white ceiling light** (3000 K – 5000 K): ESP32‑C6 
   <br/>
   <img width="98%" src="https://streak-stats.demolab.com?user=roskuttan&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
   <br/>
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=roskuttan&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="Contribution graph" />
-  <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roskuttan/roskuttan/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roskuttan/roskuttan/output/github-snake.svg" />
