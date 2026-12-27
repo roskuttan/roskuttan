@@ -31,14 +31,14 @@ Fan, battery and keyboard control for the MSI GF63 Thin, in place of MSI Dragon 
 
 <br>
 
-<a href="https://github.com/roskuttan/PartScript"><picture>
+<a href="https://github.com/falkonda/PartScript"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/gearbox-still.webp">
   <img src="assets/gearbox.webp" width="100%" alt="A red planetary gearbox with five white gears turning around a black one. Its output plate and hand wheel lie behind it.">
 </picture></a>
 
-### [PartScript](https://github.com/roskuttan/PartScript)
+### [PartScript](https://github.com/falkonda/PartScript)
 
-A small scripting language for 3D parts, written in Rust. A short script becomes an exact solid, ready as STEP, STL or 3MF. This gearbox is one of its examples: ten turns of the hand wheel give three turns out.
+A small scripting language for 3D parts, written in Rust. A short script becomes an exact solid, ready as STEP, STL or 3MF. This gearbox is one of its examples: ten turns of the hand wheel give three turns out. PartScript is part of [Falkonda](https://github.com/falkonda), my open-source tools for designing circuit boards and 3D parts.
 
 <br>
 
